@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+lab3_env/
+tiny_transformer_checkpoint.pt
+venv/
+.venv/
